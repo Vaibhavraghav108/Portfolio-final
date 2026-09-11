@@ -1,0 +1,133 @@
+.work-section {
+  width: 100%;
+  padding: 100px 5%;
+  position: relative;
+  background-color: #000000;
+  overflow: hidden;
+}
+
+.work-container {
+  width: 100%;
+  max-width: var(--cMaxWidth);
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.work-section h2 {
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 50px;
+}
+
+.work-section h2 > span {
+  color: #b74b4b;
+  text-shadow: 0 0 25px rgba(183, 75, 75, 0.6);
+}
+
+.work-flex {
+  width: 100%;
+  display: flex;
+  gap: 40px;
+  position: relative;
+  padding-bottom: 30px;
+}
+
+.work-box {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 480px;
+  box-sizing: border-box;
+  background: rgba(18, 18, 20, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(183, 75, 75, 0.2);
+  border-radius: 1.5rem;
+  flex-shrink: 0;
+  gap: 30px;
+  transition: all 0.3s ease;
+}
+
+.work-box:hover {
+  border-color: rgba(183, 75, 75, 0.6);
+  box-shadow: 0 0 35px rgba(183, 75, 75, 0.3);
+  transform: translateY(-4px);
+}
+
+.work-title {
+  justify-content: space-between;
+  display: flex;
+  width: 100%;
+  align-items: flex-start;
+}
+
+.work-title > div {
+  text-align: right;
+}
+
+.work-title h3 {
+  font-size: 36px;
+  line-height: 1;
+  margin: 0;
+  font-weight: 700;
+  color: #b74b4b;
+  font-family: var(--font-mono), monospace;
+}
+
+.work-title h4 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0;
+}
+
+.work-title p {
+  font-size: 13px;
+  color: #a1a1aa;
+  font-family: var(--font-mono), monospace;
+  margin: 0;
+}
+
+.work-info h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #e4e4e7;
+  margin: 0;
+}
+
+.work-info p {
+  font-weight: 300;
+  font-size: 14px;
+  color: #a1a1aa;
+  margin: 0;
+  margin-top: 4px;
+}
+
+.work-image {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+.work-image-in {
+  position: relative;
+  width: 100%;
+  height: 240px;
+}
+
+@media only screen and (max-width: 1024px) {
+  .work-flex {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .work-box {
+    width: 100%;
+    padding: 30px;
+  }
+}

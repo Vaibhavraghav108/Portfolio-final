@@ -1,44 +1,16 @@
 "use client";
 
-import { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
-import AntigravityBackground from "@/components/sections/AntigravityBackground";
-import TerminalWindow from "@/components/sections/TerminalWindow";
-import BootScreen from "@/components/Terminal/BootScreen";
+import AtmosphericBackground from "@/components/ui/AtmosphericBackground";
+import MainContainer from "@/components/MainContainer";
+import SmoothScroll from "@/components/ui/SmoothScroll";
 
 export default function Home() {
-  const [isBooted, setIsBooted] = useState(false);
-
   return (
-    <>
-      <AntigravityBackground />
-
-      <main className="min-h-screen flex items-center justify-center p-2 sm:p-4 md:p-8 z-10 relative">
-        <AnimatePresence mode="wait">
-          {!isBooted ? (
-            <motion.div
-              key="boot"
-              initial={false}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, scale: 0.97, filter: "blur(4px)" }}
-              transition={{ duration: 0.55, ease: "easeInOut" }}
-              className="w-full flex justify-center"
-            >
-              <BootScreen onComplete={() => setIsBooted(true)} />
-            </motion.div>
-          ) : (
-            <motion.div
-              key="terminal"
-              initial={false}
-              animate={{ opacity: 1, scale: 1, y: 0 }}
-              transition={{ duration: 0.55, ease: "easeOut" }}
-              className="w-full"
-            >
-              <TerminalWindow />
-            </motion.div>
-          )}
-        </AnimatePresence>
-      </main>
-    </>
+    <SmoothScroll>
+      <div className="relative min-h-screen bg-[#050507] text-white selection:bg-[#b74b4b]/40 selection:text-white">
+        <AtmosphericBackground />
+        <MainContainer />
+      </div>
+    </SmoothScroll>
   );
 }
