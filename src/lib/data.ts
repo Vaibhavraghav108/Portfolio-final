@@ -338,15 +338,15 @@ export const SKILL_CATEGORIES = [
 
 export const EXPERIENCE_ITEMS = [
   {
-    role: "AI Intern (Team Lead)",
+    role: "AI Intern",
     company: "InternPro",
     period: "Jun 2025 – Jul 2025",
     duration: "Jun 2025 – Jul 2025",
-    badge: "Leadership & Core ML",
+    badge: "NLP & Predictive ML",
     highlights: [
-      "Spearheaded a cross-functional engineering team to architect an MBTI Personality Prediction System utilizing Advanced NLP and Machine Learning, achieving 80%+ prediction accuracy.",
-      "Engineered a real-time deployment pipeline using Streamlit, enabling seamless user interaction, dynamic input parsing, and instant model inference.",
-      "Optimized model performance through rigorous feature engineering, tokenization tuning, and hyperparameter optimization of NLP classifiers.",
+      "Architected an MBTI Personality Prediction System using NLP and Machine Learning with 80%+ prediction accuracy.",
+      "Engineered a real-time Streamlit deployment pipeline enabling seamless user interaction and instant model inference.",
+      "Optimized model performance through rigorous feature engineering, tokenization tuning, and classifier hyperparameter search.",
     ],
     tech: ["Python", "NLP", "Machine Learning", "Streamlit", "Scikit-Learn"],
   },
@@ -357,9 +357,9 @@ export const EXPERIENCE_ITEMS = [
     duration: "Jun 2025 – Jul 2025",
     badge: "ML Pipelines & APIs",
     highlights: [
-      "Developed a high-performance Real Estate Price Prediction engine using Scikit-learn and Flask, streamlining data-driven property valuation.",
-      "Implemented a comprehensive end-to-end ML pipeline encompassing automated data cleaning, feature engineering, and cross-validation to ensure model robustness.",
-      "Integrated a RESTful API using Flask to serve model predictions, facilitating dynamic user-input processing and real-time visualization.",
+      "Developed a high-performance Real Estate Price Prediction engine using Scikit-learn and Flask for data-driven valuation.",
+      "Implemented an end-to-end ML pipeline encompassing automated data cleaning, feature engineering, and cross-validation.",
+      "Integrated a Flask RESTful API to serve model predictions with low-latency dynamic user-input processing.",
     ],
     tech: ["Python", "Scikit-learn", "Flask", "Data Preprocessing", "REST APIs"],
   },
