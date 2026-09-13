@@ -27,7 +27,6 @@ export const IDENTITY = {
   githubUsername: "Vaibhavraghav108",
   linkedin: "https://www.linkedin.com/in/vaibhav-raghav-768095282/",
   email: "vaibhavraghav108@gmail.com",
-  phone: "+91 8076494954",
   resumeUrl: "/resume.pdf",
   prompt: "vaibhav@raghav ~ /portfolio",
 };
@@ -343,7 +342,6 @@ export const EXPERIENCE_ITEMS = [
     company: "InternPro",
     period: "Jun 2025 – Jul 2025",
     duration: "Jun 2025 – Jul 2025",
-    type: "Remote",
     badge: "Leadership & Core ML",
     highlights: [
       "Spearheaded a cross-functional engineering team to architect an MBTI Personality Prediction System utilizing Advanced NLP and Machine Learning, achieving 80%+ prediction accuracy.",
@@ -357,7 +355,6 @@ export const EXPERIENCE_ITEMS = [
     company: "Edunet Foundation",
     period: "Jun 2025 – Jul 2025",
     duration: "Jun 2025 – Jul 2025",
-    type: "In-person",
     badge: "ML Pipelines & APIs",
     highlights: [
       "Developed a high-performance Real Estate Price Prediction engine using Scikit-learn and Flask, streamlining data-driven property valuation.",
@@ -416,7 +413,6 @@ export const EDUCATION = EDUCATION_ITEMS;
 export const EXPERIENCE = EXPERIENCE_ITEMS;
 export const CONTACT = {
   email: IDENTITY.email,
-  phone: IDENTITY.phone,
   linkedin: IDENTITY.linkedin,
   github: IDENTITY.github,
 };

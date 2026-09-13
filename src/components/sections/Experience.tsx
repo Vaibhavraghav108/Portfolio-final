@@ -49,8 +49,6 @@ export default function Experience() {
                     <div className="text-sm font-semibold text-[#b74b4b] flex items-center gap-2 mt-0.5">
                       <Briefcase className="w-4 h-4" />
                       <span>{item.company}</span>
-                      <span className="text-zinc-500">•</span>
-                      <span className="text-zinc-400 font-mono text-xs">{item.type}</span>
                     </div>
                   </div>
 

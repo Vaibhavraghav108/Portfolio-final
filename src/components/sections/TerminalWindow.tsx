@@ -4,7 +4,7 @@
 import { motion, AnimatePresence } from "framer-motion";
 import React, { useState, useEffect, useCallback, useRef } from "react";
 import Lenis from "lenis";
-import { Mail, Phone, ExternalLink, Code, Briefcase } from "lucide-react";
+import { Mail, ExternalLink, Code, Briefcase } from "lucide-react";
 import { WindowFrame } from "@/components/Terminal/WindowFrame";
 import { AsciiHeader } from "@/components/Terminal/AsciiHeader";
 import { TerminalSection } from "@/components/Terminal/TerminalSection";
@@ -671,7 +671,7 @@ export default function TerminalWindow() {
                     <p className="text-white font-bold">{exp.role}</p>
                     <span className="opacity-50 text-xs mt-1 sm:mt-0">{exp.duration}</span>
                   </div>
-                  <p className="opacity-90">{exp.company} • {exp.type}</p>
+                  <p className="text-[#b74b4b] font-medium">{exp.company}</p>
                   <div className="space-y-3 pt-2">
                     {exp.highlights.map((h, j) => (
                       <p key={j} className="opacity-80">{h}</p>
@@ -685,7 +685,6 @@ export default function TerminalWindow() {
       case "contact":
         const contactItems = [
           { icon: <Mail size={16} />, label: "Email", value: CONTACT.email, href: `mailto:${CONTACT.email}` },
-          { icon: <Phone size={16} />, label: "Phone", value: CONTACT.phone, href: `tel:${CONTACT.phone.replace(/\s/g, '')}` },
           { icon: <Briefcase size={16} />, label: "LinkedIn", value: "LinkedIn Profile", href: CONTACT.linkedin },
           { icon: <Code size={16} />, label: "GitHub", value: "GitHub Profile", href: CONTACT.github },
         ];

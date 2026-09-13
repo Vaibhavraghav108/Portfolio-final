@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { Mail, Copy, Check, Send, Sparkles, MapPin, Phone, ArrowUpRight } from "lucide-react";
+import { Mail, Copy, Check, Send, Sparkles, MapPin, ArrowUpRight } from "lucide-react";
 import SpotlightCard from "@/components/ui/SpotlightCard";
 import { IDENTITY } from "@/lib/data";
 import { GithubIcon, LinkedinIcon } from "@/components/ui/Icons";
@@ -105,16 +105,6 @@ export default function Contact() {
                   <div>
                     <div className="text-[11px] text-zinc-400 font-mono uppercase">LOCATION</div>
                     <div className="font-medium text-white">{IDENTITY.location}</div>
-                  </div>
-                </div>
-
-                <div className="flex items-center gap-3.5 text-sm text-zinc-300">
-                  <div className="w-10 h-10 rounded-xl bg-[#b74b4b]/15 border border-[#b74b4b]/30 text-[#b74b4b] flex items-center justify-center shrink-0">
-                    <Phone className="w-5 h-5" />
-                  </div>
-                  <div>
-                    <div className="text-[11px] text-zinc-400 font-mono uppercase">PHONE</div>
-                    <div className="font-medium text-white">{IDENTITY.phone}</div>
                   </div>
                 </div>
               </div>
